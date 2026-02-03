@@ -1,0 +1,50 @@
+/* Modern Dark Theme */
+
+QMainWindow {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #2c3e50, stop:1 #34495e);
+    color: #ecf0f1;
+}
+
+QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #3498db, stop:1 #2980b9);
+    border: 2px solid #2980b9;
+    border-radius: 10px;
+    padding: 8px 16px;
+    color: white;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #2980b9, stop:1 #3498db);
+}
+
+QPushButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #21618c, stop:1 #2e86c1);
+}
+
+QTextEdit {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #34495e, stop:1 #2c3e50);
+    border: 2px solid #7f8c8d;
+    border-radius: 8px;
+    padding: 8px;
+    color: #ecf0f1;
+}
+
+QLineEdit, QComboBox {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #34495e, stop:1 #2c3e50);
+    border: 2px solid #7f8c8d;
+    border-radius: 6px;
+    padding: 4px;
+    color: #ecf0f1;
+}
+
+QLabel {
+    color: #ecf0f1;
+    font-weight: bold;
+}
